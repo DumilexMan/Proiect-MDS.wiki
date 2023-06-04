@@ -119,7 +119,9 @@
 
 <p>De multe ori Inteligența Artificială a fost folosită pentru a mări viteza cu care era scris codul de membrii echipei, ajutând la generarea codului (copilot) sau la depanarea acestuia (reviewer).</p>
 <p>Templateurile generate de Inteligența Artificială au fost de mare ajutor deoarece au scăzut timpul care trebuia să fie dedicat cercetării modului de utilizare al tehnologiei disponibile.</p>
+
 ![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/135f58bf-2044-44bf-b50a-a9b68993a346)
+
 
 <p>Depanarea codului a fost extrem de utilă deoarece Inteligența Artificială nu era capabilă doar să descopere probleme legate de scrierea greșită a codului, dar și probleme legate de logica din spatele codului.</p>
 
