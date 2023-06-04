@@ -92,7 +92,7 @@
 
 <p>Diagrama conceptuală</p>
 
-![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/f16c8979-3779-438a-95b3-29df9a6a92a8)
+![diag_concept (1)](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/350a77b0-2967-4d66-86ef-94b9581f1a4a)
 
 
 <h2 id="Descriere cod">Descriere cod</h2>
