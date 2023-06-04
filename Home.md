@@ -90,6 +90,11 @@
 
 <h2 id="Diagrame">Diagrame</h2>
 
+<p>Diagrama conceptuală</p>
+
+![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/f16c8979-3779-438a-95b3-29df9a6a92a8)
+
+
 <h2 id="Descriere cod">Descriere cod</h2>
 <ul>
 <li>
