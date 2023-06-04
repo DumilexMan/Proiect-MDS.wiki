@@ -8,7 +8,7 @@
 <a href="#User stories">User stories</a>
 </li>
 <li>
-<a id="#Features">Features</a>
+<a href="Features">Features</a>
 </li>
 <li>
 <a href="#Diagrame">Diagrame</a>
