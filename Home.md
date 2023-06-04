@@ -34,16 +34,59 @@
 <h3>Proiectul consta intr-o aplicatie web pentru licitatii si vanzari.</h3>
 <h3>Platforma va permite sa cumparati produse intr-un mod convenabil.</h3>
 
-<b>Puteți încărca informații complete despre produsele pe care doriți să le vindeți, inclusiv imagini, descrieri și specificații. Aveți posibilitatea să stabiliți prețul de pornire și durata licitației pentru a atrage cumpărători interesați și a obține cel mai bun preț pentru produsul dumneavoastră. Modificarea informațiilor despre produse sau licitații este ușoară prin intermediul panoului de control al contului.
-</b>
-<b>Dacă sunteți în căutarea unui produs specific, puteți utiliza funcționalitatea noastră de căutare și filtrare avansată. Puteți căuta și filtra produsele disponibile în funcție de categorie, preț,data publicata astfel încât să găsiți exact ceea ce căutați.
-</b>
-<b>Pe lângă licitații, platforma noastră vă permite să vindeți și să cumpărați produse la preț fix. Puteți stabili prețul dorit pentru produsele dumneavoastră și cumpărătorii interesați vă pot contacta direct prin intermediul platformei pentru a discuta detalii și a finaliza tranzacția.
-</b>
+<p>Puteți încărca informații complete despre produsele pe care doriți să le vindeți, inclusiv imagini, descrieri și specificații. Aveți posibilitatea să stabiliți prețul de pornire și durata licitației pentru a atrage cumpărători interesați și a obține cel mai bun preț pentru produsul dumneavoastră. Modificarea informațiilor despre produse sau licitații este ușoară prin intermediul panoului de control al contului.
+</p>
+<p>Dacă sunteți în căutarea unui produs specific, puteți utiliza funcționalitatea noastră de căutare și filtrare avansată. Puteți căuta și filtra produsele disponibile în funcție de categorie, preț,data publicata astfel încât să găsiți exact ceea ce căutați.
+</p>
+<p>Pe lângă licitații, platforma noastră vă permite să vindeți și să cumpărați produse la preț fix. Puteți stabili prețul dorit pentru produsele dumneavoastră și cumpărătorii interesați vă pot contacta direct prin intermediul platformei pentru a discuta detalii și a finaliza tranzacția.
+</p>
+<p>Gestionarea contului și a informațiilor despre produsele dumneavoastră este ușoară și intuitivă. Puteți accesa și actualiza informațiile dvs. în orice moment, pentru a vă optimiza timpul și a avea o experiență plăcută de utilizare.
+</p>
+<p>Pentru întrebări sau neclarități, platforma noastră oferă o pagină de întrebări la care alți utilizatori pot răspunde, oferindu-vă suport.
+</p>
 
 <h2 id="User stories">User stories</h2>
 
+<ul>
+<li>Ca un utilizator care vrea să vândă un produs prin licitație, doresc să pot încărca informații despre produsul meu, să stabilesc prețul de pornire și durata licitației, astfel încât să pot atrage cumpărători interesați și să obțin cel mai bun preț pentru produsul meu.
+</li>
+<li>Ca un utilizator pot sa  modific datele produselor si licitatiilor mele. 
+</li>
+<li>Ca un cumpărător care caută un produs specific, doresc să pot căuta și filtra produsele disponibile în funcție de diferite criterii, cum ar fi categorie, preț și starea produsului, pentru a găsi exact ceea ce caut.
+</li>
+<li>Ca un utilizator care vrea să cumpere un produs prin anunț propriu-zis, doresc să pot să încarc informații despre produsul meu, să stabilesc prețul și să îl promovez în cadrul site-ului, astfel încât să îl fac cât mai vizibil pentru potențialii cumpărători.
+</li>
+<li>Ca un cumpărător interesat de un produs care este deja disponibil prin anunț propriu-zis, doresc să pot să contactez vânzătorul direct prin intermediul site-ului pentru a discuta detalii despre produs, a negocia prețul și a face tranzacția.
+</li>
+<li>Utilizatorul aplicatiei poate fi atat vanzator cat si cumparator. Ca si cumparator acesta poate vinde produse direct la un pret fix, ales de acesta, dar poate si sa scoata produse la licitatie, la un pret de start fixat de acesta. Pretul de vanzare final al produsului scos la licitatie poate fi mai mare datorita ofertelor cumparatorilor.
+</li>
+<li>Ca un utilizator care vinde sau cumpără produse frecvent, doresc să pot să îmi gestionez contul și informațiile despre produsele mele într-un mod ușor și intuitiv, astfel încât să îmi optimizez timpul și să am o experiență de utilizare plăcută.
+</li>
+<li>Ca un utilizator care are nevoie de ajutor sau are întrebări, doresc să am acces la o pagina de intrebari la care-mi pot raspunde alti utilizatori care ma pot ajuta in legatura cu utilizarea paginii.
+</li>
+<li>Ca un utilizator pot avea acces la tranzactiile la care am avut parte si pot oferi un feedback utilizatorilor cu care am avut contact din perspectiva de cumparator sau vanzator.
+</li>
+<li>Ca un utilizator pot avea acces la toate feedback-urile altor utilizatori din perspectiva de vanzator sau comparator pentru a ne asigura de calitatea utilizatorului
+</li>
+<li>Ca un utilizator nu vreau ca alti utilizatori să își poată licita la proprile licitații pentru a crește prețul.
+</li>
+</ul>
+
+
 <h2 id="Features">Features</h2>
+
+<ul>
+<li>Utilizatorul va putea vizualiza atat anunturi verificate cat si neverificate, iar decizia de a cumpara va fi a sa. Un admin va certifica eventuala autenticitate a produsului.
+</li>
+<li>Utilizatorului ii vor aparea la sectiunea de recomandate,produse si licitatii care corespund tiparului tranzactiilor anterioare pe care le-a efectuat acesta.
+</li>
+<li>Utilizatorul nu va putea adauga produse ce s-ar putea vinde doar in mod illegal.
+</li>
+<li>In momentul cand s-a incheiat o tranzactie cumparatorul si vanzatorul vor primi un email in legatura cu acest lucru.
+</li>
+<li>Daca un utilizator primeste doar review-uri dezamagitoare in legatura cu calitatea sa de cumparator sau de vanzator acesta sa nu mai aiba drepturi la achizitii.
+</li>
+</ul>
 
 <h2 id="Diagrame">Diagrame</h2>
 
@@ -62,6 +105,23 @@
 
 <h2 id="AI">Folosirea unui A.I. pentru asistență - ChatGPT</h2>
 
+<p>În cadrul acestui proiect am folosit Inteligența Artificială (ChatGPT) pentru a ne ușura munca, aceasta având rolul de asistență.
+</p>
+<p>Pe parcursul proiectului Inteligența Artificială ne-a ajutat la:
+</p>
+<ul>
+<li>Generarea de template-uri.</li>
+<li>Gasirea de bug-uri.</li>
+<li>Explicarea functionalităților unor functii.</li>
+<li>Refactoring.</li>
+<li>Completarea codului după template-uri date.</li>
+</ul>
+
+<p>De multe ori Inteligența Artificială a fost folosită pentru a mări viteza cu care era scris codul de membrii echipei, ajutând la generarea codului (copilot) sau la depanarea acestuia (reviewer).</p>
+<p>Templateurile generate de Inteligența Artificială au fost de mare ajutor deoarece au scăzut timpul care trebuia să fie dedicat cercetării modului de utilizare al tehnologiei disponibile.</p>
+![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/cb90b34e-1d35-4d6e-aebf-e8adf3f19227)
+
+<p>Depanarea codului a fost extrem de utilă deoarece Inteligența Artificială nu era capabilă doar să descopere probleme legate de scrierea greșită a codului, dar și probleme legate de logica din spatele codului.</p>
 
 
 
