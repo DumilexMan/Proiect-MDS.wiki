@@ -30,6 +30,9 @@
 <li>
 <a href="#AI">Folosirea unui A.I. pentru asistență - ChatGPT</a>
 </li>
+<li>
+<a href="#Workflow">Workflow</a>
+</li>
 
 
 <h2 id="Descriere_proiect">Descrierea proiectului</h2>
@@ -139,7 +142,7 @@
 ![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/0fc8368a-7a04-46d4-b9dd-d628c80e604a)
 
 
-
+<h2 id="Workflow">Workflow</h2>
 
 
 
