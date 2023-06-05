@@ -502,5 +502,6 @@ Rezultate
 
 ![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/54919be5-0ffe-407c-9aa7-9179f044c361)
 
+![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/51416ef6-76da-479e-b8c6-ec1dc1a5d9c5)
 
 
