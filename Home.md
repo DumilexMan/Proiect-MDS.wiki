@@ -33,6 +33,10 @@
 <li>
 <a href="#AI">Folosirea unui A.I. pentru asistență - ChatGPT</a>
 </li>
+<li>
+<a href="#Issues">Issues</a>
+</li>
+
 
 
 
@@ -247,7 +251,35 @@ def send_message():
 <li>
 <h3 id="Code standards">Code standards</h3>
 </li>
+<p>În timpul scrierii codului am avut grijă să:</p>
+<ul>
+<li>
+Tratăm excepții:
+<ul>
+<li>
+<pre>
+try:
+    vanzator = User.query.filter_by(id_user=tranzactie.seller_id).first()
+    cumparator = User.query.filter_by(id_user=tranzactie.buyer_id).first()
+except AttributeError:
+    flash('Cale gresita!', 'warning')
+    return render_template('transactions.html')
+</pre>
+</li>
+
 </ul>
+</li>
+
+<li>
+Restricționăm accesul neautorizat
+<ul>
+<li>
+@login_required
+</li>
+</ul>
+</li>
+</ul>
+
 
 <h2 id="Source control">Source control</h2>
 <h3>Branches</h3>
@@ -314,7 +346,11 @@ branch frontend_final - optimizarea frontendului pe anumite fisiere necorelate c
 ![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/0fc8368a-7a04-46d4-b9dd-d628c80e604a)
 
 
+<h2 id="Issues">Issues</h2>
 
+<p>Pentru a rezolva bug-uri depistate am creat mai multe issues și branch-uri.</p>
+
+<a href="https://github.com/DumilexMan/Proiect-MDS/pulse">Issues/Branches</a>
 
 
 
