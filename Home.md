@@ -100,6 +100,11 @@
 
 ![diag_concept (1)](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/350a77b0-2967-4d66-86ef-94b9581f1a4a)
 
+<p>Diagrama WorkFlow</p>
+
+![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/fac3e465-04f8-4a69-beda-a4a96110f058)
+
+
 
 <h2 id="Descriere cod">Descriere cod</h2>
 <ul>
