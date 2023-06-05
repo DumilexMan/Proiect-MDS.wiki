@@ -28,6 +28,9 @@
 </li>
 </ul>
 <li>
+<a href="#Source control">Source control</a>
+</li>
+<li>
 <a href="#AI">Folosirea unui A.I. pentru asistență - ChatGPT</a>
 </li>
 <li>
@@ -118,6 +121,43 @@
 <h3 id="Code standards">Code standards</h3>
 </li>
 </ul>
+
+<h2 id="Source control">Source control</h2>
+<h3>Branches</h3>
+<p><a href="https://github.com/MirceaPetcu/Proiect-MDS/branches/active">https://github.com/MirceaPetcu/Proiect-MDS/branches/active<a/>
+</p>
+<p><a href="https://github.com/DumilexMan/Proiect-MDS/branches">https://github.com/DumilexMan/Proiect-MDS/branches</a>
+</p>
+
+
+
+<ul>
+<li>
+In branch-ul Adam am dezvoltat pagina de intrebari si raspunsuri,posibilitatea de a oferi un feedback unei tranzactii din perspectiva de cumparator si vanzator.
+</li>
+<li>
+branch licitatie - adaugarea optiunii de a face licitatii pe langa posibilitatea de a post anunturi clasice
+</li>
+<li>
+branch buy-problem - rezolvarea bug-ului de functionalitate: cumparatorului nu i se trecea in proprietate bunul cumparat de la vanzator, respectiv vanzatorului ii ramanea produsul
+</li>
+<li>
+branch dashboard - adaugarea unui dashboard pentru gestionarea informatiilor contului utilizatorului
+</li>
+<li>
+branch refactor-optim - optimizarea functionalitatilor proiectului, tratarea de exceptii, rezolvarea problemelor de legate de inchiderea anunturilor/licitatiilor
+</li>
+<li>
+branch frontend-mircea - adaugarea de frontend peste toate fisierele de autentificare si de datele personale ale utilizatorului
+</li>
+<li>
+branch frontend_final - optimizarea frontendului pe anumite fisiere necorelate cu tema proiectului
+</li>
+</ul>
+
+<h3>Commits</h3>
+<p><a href="https://github.com/DumilexMan/Proiect-MDS/commits?author=DumilexMan">https://github.com/DumilexMan/Proiect-MDS/commits?author=DumilexMan</a>
+</p>
 
 <h2 id="AI">Folosirea unui A.I. pentru asistență - ChatGPT</h2>
 
