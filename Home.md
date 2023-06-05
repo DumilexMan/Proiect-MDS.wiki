@@ -242,6 +242,8 @@ def send_message():
 <li>
 <h3 id="Refactoring">Refactoring</h3>
 </li>
+<p>Pe parcursul proiectului codul a fost mereu refactorizat, îmbunătățind vizibilitatea și modularitatea lui.</p>
+<a href="https://github.com/DumilexMan/Proiect-MDS/commit/2402849beaa4c3a59f1ba224a8fe9d804776edaf">Exemple</a>
 <li>
 <h3 id="Code standards">Code standards</h3>
 </li>
