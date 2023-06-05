@@ -45,8 +45,8 @@
 
 <h2 id="Descriere_proiect">Descrierea proiectului</h2>
 
-<h3>Proiectul consta intr-o aplicatie web pentru licitatii si vanzari.</h3>
-<h3>Platforma va permite sa cumparati produse intr-un mod convenabil.</h3>
+<h3>Proiectul consta într-o aplicație web pentru licitații și vânzări.</h3>
+<h3>Platforma va permite să cumpărați produse într-un mod convenabil.</h3>
 
 <p>Puteți încărca informații complete despre produsele pe care doriți să le vindeți, inclusiv imagini, descrieri și specificații. Aveți posibilitatea să stabiliți prețul de pornire și durata licitației pentru a atrage cumpărători interesați și a obține cel mai bun preț pentru produsul dumneavoastră. Modificarea informațiilor despre produse sau licitații este ușoară prin intermediul panoului de control al contului.
 </p>
