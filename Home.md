@@ -112,6 +112,133 @@
 <li>
 <h3 id="Exemple">Exemple</h3>
 </li>
+
+<ul>
+<li>
+Trimitere mesaje
+</li>
+<ul>
+<li>
+Informații: Pagină de pe care se trimit mesaje altor utilizatori.
+</li>
+<li>
+Descriere comportament: Pagina va avea 2 câmpuri de completat: Destinatar și Mesaj. Căsuța destinatar primește numele unui utilizator iar căsuța mesaj primește mesajul către acesta. Această pagină poate fi folosită și în combinație cu pagina de anunțuri, completând automat câmpul pentru numele utilizatorului.
+</li>
+</ul>
+<div style="width: 500px; height: 300px; border: 1px solid black;">
+  <div style="width: 50%; height: 100%; float: left; border-right: 1px solid black;">
+    <h3>HTML</h3>
+    <pre>
+      &lt;link rel="stylesheet" href="static/css/send_message.css"&gt;
+      &lt;div id="casuta_prime"&gt;
+        &lt;h1&gt;Trimite mesaj&lt;/h1&gt;
+        &lt;form action="" method="post"&gt;
+          &lt;input type="message_text" name="receiver_name" value="{% if nume %}{{ nume }}{% else %}receiver_name{% endif %}"&gt;
+          &lt;br&gt;&lt;br&gt;
+          &lt;textarea name="message_text" rows="5"&gt;&lt;/textarea&gt;&lt;br&gt;&lt;br&gt;
+          &lt;input type="submit" class="custom-button" value="Trimite"&gt;
+        &lt;/form&gt;
+      &lt;/div&gt;
+    </pre>
+  </div>
+  <div style="width: 50%; height: 100%; float: right;">
+    <h3>PYTHON</h3>
+    <pre>
+@app.route('/send_message', methods=['GET', 'POST'])
+@login_required
+def send_message():
+    # Parse request data
+    if request.method == 'POST':
+        sender_id = current_user.id_user
+        receiver_name = request.form['receiver_name']
+        receiver_id = User.query.filter_by(username=receiver_name).first()
+        if receiver_id is None:
+            flash('Nume gresit')
+            return redirect(url_for('send_message'))
+
+        receiver_id = receiver_id.id_user
+        message_text = request.form['message_text']
+        message_text = encrypt(message_text)
+        # Validate request data
+        if not receiver_id or not message_text:
+            return 'Toate câmpurile sunt obligatorii!', 400
+
+        # Create a new message
+        new_message = Message(sender_id=sender_id,
+                              receiver_id=receiver_id,
+                              message_text=message_text)
+
+        # Add message to database
+        db.session.add(new_message)
+        db.session.commit()
+
+        # Return success message
+        flash('Mesajul a fost trimis cu succes!', 'success')
+        return redirect(url_for('send_message'))
+
+    else:
+        return render_template('send_message.html')
+</pre>
+
+<li>
+Pagina de login
+</li>
+<ul>
+<li>
+Informații: Pagina folosită pentru a loga un utilizator.
+</li>
+<li>
+Descriere comportament: Chiar dacă este folosită în mod uzual doar pentru logare, această pagină este de multe ori utilă fiind ruta pe care o trimite site-ul dacă un utilizator nelogat încearcă să acceseze ceva ce necesită să fii logat.
+</li>
+</ul>
+<div style="width: 500px; height: 300px; border: 1px solid black;">
+  <div style="width: 50%; height: 100%; float: left; border-right: 1px solid black;">
+    <h3>HTML</h3>
+    
+![image](https://github.com/DumilexMan/Proiect-MDS/assets/93475691/1e3a0408-fe4d-47e4-ac68-b2c65decbeec)
+
+
+  </div>
+  <div style="width: 50%; height: 100%; float: right;">
+    <h3>PYTHON</h3>
+    <pre>
+@app.route('/send_message', methods=['GET', 'POST'])
+@login_required
+def send_message():
+    # Parse request data
+    if request.method == 'POST':
+        sender_id = current_user.id_user
+        receiver_name = request.form['receiver_name']
+        receiver_id = User.query.filter_by(username=receiver_name).first()
+        if receiver_id is None:
+            flash('Nume gresit')
+            return redirect(url_for('send_message'))
+
+        receiver_id = receiver_id.id_user
+        message_text = request.form['message_text']
+        message_text = encrypt(message_text)
+        # Validate request data
+        if not receiver_id or not message_text:
+            return 'Toate câmpurile sunt obligatorii!', 400
+
+        # Create a new message
+        new_message = Message(sender_id=sender_id,
+                              receiver_id=receiver_id,
+                              message_text=message_text)
+
+        # Add message to database
+        db.session.add(new_message)
+        db.session.commit()
+
+        # Return success message
+        flash('Mesajul a fost trimis cu succes!', 'success')
+        return redirect(url_for('send_message'))
+
+    else:
+        return render_template('send_message.html')
+</pre>
+</ul>
+
 <li>
 <h3 id="Refactoring">Refactoring</h3>
 </li>
